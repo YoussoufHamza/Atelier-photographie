@@ -1,0 +1,10 @@
+/config.local.php
+/.env*
+/uploads/*
+!/uploads/.htaccess
+/Images/*
+*.sql
+!/sql/schema.sql
+*.log
+*.dpapi
+*.zip
