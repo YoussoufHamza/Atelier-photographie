@@ -1,7 +1,2 @@
-Options -Indexes
-Require local
-RewriteEngine On
-RewriteRule (^|/)\. - [F]
-<FilesMatch "(?i)(^config\.|\.(?:sql|ini|log|env|dpapi|bak)$)">
-    Require all denied
-</FilesMatch>
+# Le projet doit être servi exclusivement depuis public/.
+Require all denied

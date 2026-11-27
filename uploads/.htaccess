@@ -1,4 +1,0 @@
-Options -Indexes -ExecCGI
-<FilesMatch "(?i)^(?!.*\.(jpg|jpeg|png|gif|webp)$).*$">
-    Require all denied
-</FilesMatch>

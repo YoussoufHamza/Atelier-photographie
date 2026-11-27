@@ -1,0 +1,8 @@
+{
+    "db_host": "127.0.0.1",
+    "db_port": 3308,
+    "db_name": "sixteen_prod_portfolio",
+    "db_user": "COMPTE_A_CONFIGURER",
+    "db_password": "",
+    "admin_hash": ""
+}

@@ -1,10 +1,29 @@
-/config.local.php
-/.env*
-/uploads/*
-!/uploads/.htaccess
-/Images/*
+# Configuration et état local
+/config.local.json
+/.config-local-*
+.env
+.env.*
+*.local.json
+!/config.example.json
+*.log
+/app/admin-login-state.json
+/var/
+
+# Bases, exports, instantanés et sauvegardes
 *.sql
 !/sql/schema.sql
-*.log
+!/sql/demo.sql
+*.sqlite*
+*.dump
+*.bak
 *.dpapi
 *.zip
+*.7z
+*.tar*
+*.gz
+
+# Médias et captures laissés hors du dépôt
+/public/assets/photos/
+/photos-source/
+/captures/
+/public/uploads/

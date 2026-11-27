@@ -1,0 +1,9 @@
+Options -Indexes
+Require local
+
+RewriteEngine On
+RewriteRule (^|/)\. - [F]
+
+<FilesMatch "(?i)\.(?:sql|bak|ini|log|env|dpapi)$">
+    Require all denied
+</FilesMatch>
